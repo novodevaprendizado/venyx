@@ -1,1 +1,146 @@
+-- HAVAC | Guia de estudos por divisão
+-- Arquivo de dados: carregue o conteúdo e use a tabela retornada.
 
+return {
+    BFE = {
+        nome = "Batalhão de Forças Especiais",
+        perguntas = {
+            {
+                pergunta = "O que é o BFE?",
+                resposta = "O BFE é a divisão responsável por realizar operações especiais, proteger o quartel e manter a ordem e a segurança do Exército.",
+                tempo = { pc_mobile = 18, console = 37 },
+            },
+            {
+                pergunta = "Qual a função do Batalhão de Forças Especiais?",
+                resposta = "Formar militares de elite por meio de treinamentos, patrulhamentos e operações, mantendo a disciplina e a organização da divisão.",
+                tempo = { pc_mobile = 18, console = 37 },
+            },
+            {
+                pergunta = "Quais as características do escudo do BFE?",
+                resposta = "Fundo preto com bordas amarelas. No centro há um paraquedas branco junto de uma faca vermelha e, na parte inferior, a faixa ‘Forças Especiais’.",
+                tempo = 38,
+            },
+        },
+    },
+
+    BPE = {
+        nome = "Batalhão de Polícia do Exército",
+        comandante = "zCostasz",
+        subcomandante = "Matheuslindo587",
+        lema = "Orientar o Responsável, Corrigir o Irresponsável, Prender o Incorrigível.",
+        saudacoes = {
+            "Saudações, senhores Policiais.",
+            "Saudações, senhor Policial.",
+        },
+    },
+
+    BAC = {
+        perguntas = {
+            {
+                pergunta = "Qual a importância do BAC no Exército Brasileiro?",
+                resposta = "O BAC é essencial para a execução de operações de alto risco, atuando onde forças convencionais não conseguem operar com a mesma eficiência. Ele garante rapidez, precisão e surpresa em missões críticas, contribuindo para a segurança nacional e a defesa da soberania.",
+            },
+            {
+                pergunta = "Por que a disciplina é importante dentro do BAC?",
+                resposta = "A disciplina é importante porque garante organização, respeito à hierarquia, cumprimento das ordens e eficiência.",
+            },
+        },
+    },
+
+    CIE = {
+        funcao = "Agente",
+        criador = "vicofjgfhf",
+        subcriador = "RIP_dabfj8w",
+        comandante = "eriqurrr",
+        subcomandante = "Rodrigopao8",
+        saudacoes = {
+            "Saudações, senhores Agentes.",
+            "Saudações, senhores Fantasmas.",
+            "Saudações, senhor Agente.",
+            "Saudações, senhor Fantasma.",
+        },
+        lema = "Inteligência para Vitória & Saber para Prever.",
+    },
+
+    CIFGS_CIGS = {
+        nome = "TAF — Teste de Aptidão Física: CIGS",
+        lema = "Treinar para resistir & Combater para vencer.",
+        comandante = "Sagas",
+        subcomandante = "Deselegant",
+        saudacoes = {
+            "Saudações, senhor Guerreiro de Selva.",
+            "Saudações, senhores Guerreiros de Selva.",
+        },
+        inicio = {
+            "Retirar a boina, dar saudações ao instrutor e passar pelos escudos.",
+        },
+    },
+
+    CYBER = {
+        nome = "Comando de Defesa Cibernética",
+        saudacao = "Saudações, senhores Analistas.",
+        criador = "wAnTee16j5156",
+        donos = { "MaxTheJp1", "ItsMeLyrio", "Gabriel2444q" },
+        comandante = "highanddry98",
+        subcomandante = "Não tem.",
+        lema = "Segurança no ciberespaço, soberania para a Nação.",
+        juramento = "Juro guardar sigilo sobre tudo que ver e ouvir no COMDCIBER!",
+    },
+
+    CAAT = {
+        nome = "Batalhão de Infantaria de Caatinga (BI CAAT)",
+        comandante = "pr_xin",
+        subcomandante = "xKurotsunoo",
+        lema = "O pai cria, a mãe educa e a Caatinga elimina.",
+        saudacoes = {
+            "Saudações, senhores Guardiões da Caatinga.",
+            "Saudações, senhor Guardião da Caatinga.",
+        },
+        perguntas = {
+            {
+                pergunta = "Por que você quer entrar no BI CAAT?",
+                resposta = "Quero entrar no BI CAAT porque tenho interesse em fazer parte de uma unidade que valoriza a disciplina, o respeito, a responsabilidade e o trabalho em equipe. Quero aprender, evoluir e mostrar que sou capaz de cumprir as funções que forem atribuídas a mim com dedicação e comprometimento. Também quero representar o BI CAAT com respeito, seguir a hierarquia e os regulamentos da unidade e contribuir para manter a organização e a união entre seus integrantes. Estou disposto a aprender com meus superiores e dar o meu melhor durante minha trajetória na unidade.",
+            },
+            {
+                pergunta = "Por que a disciplina é importante dentro do BI CAAT?",
+                resposta = "A disciplina é importante dentro do BI CAAT porque mantém a organização, o respeito à hierarquia e o bom funcionamento da unidade. Um militar disciplinado sabe cumprir ordens, respeitar seus superiores e companheiros e agir de acordo com as regras estabelecidas. Por isso, considero a disciplina essencial para manter a ordem e para que todos possam cumprir suas funções corretamente.",
+            },
+            {
+                pergunta = "Qual a importância do BI CAAT no Exército Brasileiro?",
+                resposta = "O BI CAAT é importante porque representa uma unidade de Infantaria de Caatinga que valoriza a disciplina, a responsabilidade, o respeito à hierarquia e o trabalho em equipe. Além disso, a unidade contribui para o desenvolvimento de seus integrantes, ensinando-os a cumprir suas funções com dedicação, responsabilidade e respeito aos seus superiores e companheiros.",
+            },
+        },
+    },
+
+    REC_MEC = {
+        nome = "Cavalaria",
+        comandante = "terro_2433",
+        subcomandante = "Contanum5bl",
+        lemas = {
+            "Haverá sempre uma Cavalaria!",
+            "Aço na mente, motor no peito e honra na missão!",
+        },
+        saudacoes = {
+            "Saudações, senhores Cavaleiros.",
+            "Saudações, senhor Cavaleiro.",
+        },
+        licencas = {
+            "Licença, senhores Cavaleiros.",
+            "Licença, senhor Cavaleiro.",
+            "Com licença, senhores Cavaleiros.",
+            "Com licença, senhor Cavaleiro.",
+        },
+        comandos_marcha = {
+            "ATENÇÃO TURNO, PREPARAR PARA MARCHAR!",
+            "ATENÇÃO TURNO, MARCHEM!",
+            "ATENÇÃO PELOTÃO, PREPARAR PARA MARCHAR!",
+            "ATENÇÃO PELOTÃO, MARCHEM!",
+        },
+        entrada_taf = {
+            "Entrar com corpo quadrado, pegar a boina e a G36C e ir com ela na mão até a fila.",
+            "Responder: ‘Eu concordo com os termos.’",
+        },
+        credito = "Jah",
+        anotacao_data = "19/08/2026 21:45",
+    },
+}
