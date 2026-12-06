@@ -68,7 +68,7 @@ local ICONS = {
     folder        = "",
     chevron_down  = "",
     unload        = "",
-    volt          = "",
+    eb_soucre     = "rbxassetid://100487140573786",
     eb_delta      = "rbxassetid://104217305000999",
 }
 
